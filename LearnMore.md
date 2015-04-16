@@ -17,3 +17,8 @@ Hasse var sjuk en vecka och skulle jobba hemma för att komma ikapp med arbetet 
 **Målgrupp**
 ***
 Gruppen som vi ägnar hemsidan och dess design till är Lärarna, eleverna och föräldrarna så att alla kan hitta allt lätt och snabbt
+***
+**Lektion 1**
+***
+Hem prototypen är klar och ska använda den som bas till kommande prototyper. de funktioner som saknades har hittats och de funktioner som finns har blivit uppdaterade och förbättrade i teori. "Nyheter" på "hem" har lagts till så elever ser direkt vad som föregår på skolan och får viktig information direkt.
+***
